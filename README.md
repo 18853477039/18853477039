@@ -6,6 +6,10 @@ I build LLM systems end to end: fine-tuning and evaluating domain models, making
 
 ## Featured projects
 
+### 🤖 [so101-teleop-sim2real](https://github.com/18853477039/so101-teleop-sim2real)
+
+**SO-101 teleoperation and GR00T N1.7 policy evaluation in Isaac Lab** — vial pick-and-place into a rack, with a strict eval protocol (no reset pre-placement, 0.10 m grasp-lift check), persistent per-episode results, and a **44.0% success rate** over 100 episodes (95% CI 34.7–53.8).
+
 ### 🦾 [embodied-data-infra](https://github.com/18853477039/embodied-data-infra)
 
 End-to-end data infrastructure for LeRobot robotic-arm datasets — **collect → clean → convert → train** behind a single CLI, with shared config contracts and auditable artifacts.
@@ -29,4 +33,5 @@ vLLM inference benchmarks on Qwen2-7B (RTX 4090): **AWQ INT4, INT8 KV-cache, sin
 ## Currently
 
 - Building reproducible data pipelines for robot learning (LeRobot · HIL-SERL)
+- Teleoperating and evaluating SO-101 policies in Isaac Lab (GR00T N1.7)
 - Open to **AI / LLM engineer** roles in Shanghai
