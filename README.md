@@ -1,6 +1,6 @@
-# Security Engineer 👋
+# Hi, I'm jishoukai 👋
 
-6 years in foundational security · continuous learner · exploring LLM / Agent / RAG security
+**Security Engineer** · 6 years building security platforms & tools, running security operations · continuous learner · exploring LLM / Agent / RAG security
 
 [中文](README.zh-CN.md)
 
@@ -19,7 +19,7 @@
 
 ### 👋 About me
 
-A security engineer with **6 years of experience in foundational security**.
+A security engineer with **6 years of experience in security platforms, tooling, and operations**.
 
 I've built security platforms and tools and helped put security operations into practice — bastion host, ACL / firewall policy management, cloud security center, and vehicle security operations center are familiar ground. I like security that actually lands: auditable, operable, and sustainable.
 
