@@ -1,6 +1,6 @@
 # Hi, I'm jishoukai 👋
 
-**Security Engineer** · 6 years building security platforms & tools, running security operations · continuous learner · exploring LLM / Agent / RAG security
+**Security Engineer** · 6 years building security platforms & tools, running security operations · continuous learner · focusing on LLM & Agent security
 
 [中文](README.zh-CN.md)
 
@@ -21,15 +21,15 @@
 
 A security engineer with **6 years of experience in security platforms, tooling, and operations**.
 
-I've built security platforms and tools and helped put security operations into practice — bastion host, ACL / firewall policy management, cloud security center, and vehicle security operations center are familiar ground. I like security that actually lands: auditable, operable, and sustainable.
+I've built security platforms and tools and driven security operations — bastion host, ACL / firewall policy management, cloud security center, and vehicle security operations center are familiar ground. I focus on practical, production-ready security: auditable, operable, and sustainable.
 
-I've also touched voice interaction systems, intent recognition, and robotics; self-taught the full LLM stack, and played hands-on with LeRobot and MuJoCo / Isaac Sim. Right now I'm exploring **LLM security**, especially **Agent security** and **RAG security**.
+I've also worked briefly with voice interaction systems, intent recognition, and robotics; self-taught the full LLM stack, with hands-on experience in LeRobot, MuJoCo, and Isaac Sim. Right now I'm focusing on **LLM security** — especially **Agent security** and **RAG security** — bringing 6 years of production security infrastructure experience into the AI stack.
 
 ### 🔭 Exploring
 
-- **Agent security** — prompt injection (direct / indirect), tool-calling and MCP permissions, sandbox isolation, human confirmation for high-risk actions, runtime audit
-- **RAG security** — knowledge-base ACL, permission-aware retrieval, vector store isolation, knowledge / memory poisoning, trustworthy provenance
-- **Guardrails & evaluation** — input/output guardrails, anomaly detection, red teaming and attack scenario libraries
+- **Agent security** — prompt injection (direct / indirect), tool-calling and MCP permissions, sandbox isolation, Human-in-the-Loop (HITL) approval, runtime audit
+- **RAG security** — knowledge-base ACL, permission-aware retrieval, vector store isolation, knowledge / memory poisoning, data provenance & lineage
+- **Guardrails & evaluation** — input/output safety guardrails, anomaly detection, red teaming and attack scenario libraries
 
 ### 🧪 What I do here
 
@@ -40,4 +40,4 @@ I've also touched voice interaction systems, intent recognition, and robotics; s
 
 **Robotics**: [so101-teleop-sim2real](https://github.com/18853477039/so101-teleop-sim2real) · [embodied-data-infra](https://github.com/18853477039/embodied-data-infra) · [ros2-humble-tutorials](https://github.com/18853477039/ros2-humble-tutorials)
 
-💼 Open to AI security opportunities in Shanghai — feel free to reach out.
+💼 Open to AI security opportunities in Shanghai — feel free to reach out · 📧 jishoukai@163.com
