@@ -29,26 +29,11 @@
 
 也接触过语音交互系统、意图识别与机器人；自学了大模型全栈技术，也动手玩过 LeRobot 和 MuJoCo / Isaac Sim。现在在 **LLM 安全** 方向探索，尤其是 **Agent 安全** 与 **RAG 安全**。
 
-### 🏷️ 标签
-
-**安全**
-`堡垒机 / 运维审计` `ACL / 防火墙策略` `SOC` `VSOC` `资产治理` `漏洞管理` `安全运营` `权限与审计` `审批流` `安全网关`
-
-**大模型 / Agent**
-`Agent` `RAG` `MCP` `Function Calling` `意图识别 / 拒识` `BERT 微调` `Rerank 微调 / 蒸馏` `LoRA` `量化` `vLLM` `PyTorch` `LLaMA-Factory`
-
-**语音 & 机器人**
-`ASR 网关` `LeRobot` `SO-101 数采` `MuJoCo` `Isaac Sim` `ROS 2`
-
-**工程**
-`Python` `Django / DRF / Flask / FastAPI` `Go` `Vue` `MySQL / Redis / Kafka / Elasticsearch / MongoDB / Milvus` `Docker` `Kubernetes` `Linux`
-
 ### 🔭 正在探索
 
 - **Agent 安全** —— 提示注入（直接 / 间接）、工具调用与 MCP 权限控制、沙箱隔离、高危操作确认、运行时审计
 - **RAG 安全** —— 知识库 ACL、权限感知检索、向量库隔离、知识库 / 记忆投毒、可信溯源
 - **护栏与评测** —— 输入输出护栏、异常行为检测、红队评测与攻击场景库
-- 关注：OWASP LLM Top 10 · OWASP Agentic AI · MITRE ATLAS
 
 ### 🧪 平时在做什么
 
@@ -76,26 +61,11 @@ I've built security platforms and tools and helped put security operations into 
 
 I've also touched voice interaction systems, intent recognition, and robotics; self-taught the full LLM stack, and played hands-on with LeRobot and MuJoCo / Isaac Sim. Right now I'm exploring **LLM security**, especially **Agent security** and **RAG security**.
 
-### 🏷️ Tags
-
-**Security**
-`bastion host / privileged access audit` `ACL / firewall policy` `SOC` `VSOC` `asset governance` `vulnerability management` `security operations` `access & audit` `approval flows` `security gateway`
-
-**LLM / Agent**
-`Agent` `RAG` `MCP` `Function Calling` `intent recognition / rejection` `BERT fine-tuning` `reranker fine-tuning / distillation` `LoRA` `quantization` `vLLM` `PyTorch` `LLaMA-Factory`
-
-**Voice & Robotics**
-`ASR gateway` `LeRobot` `SO-101 data collection` `MuJoCo` `Isaac Sim` `ROS 2`
-
-**Engineering**
-`Python` `Django / DRF / Flask / FastAPI` `Go` `Vue` `MySQL / Redis / Kafka / Elasticsearch / MongoDB / Milvus` `Docker` `Kubernetes` `Linux`
-
 ### 🔭 Exploring
 
 - **Agent security** — prompt injection (direct / indirect), tool-calling and MCP permissions, sandbox isolation, human confirmation for high-risk actions, runtime audit
 - **RAG security** — knowledge-base ACL, permission-aware retrieval, vector store isolation, knowledge / memory poisoning, trustworthy provenance
 - **Guardrails & evaluation** — input/output guardrails, anomaly detection, red teaming and attack scenario libraries
-- Following: OWASP LLM Top 10 · OWASP Agentic AI · MITRE ATLAS
 
 ### 🧪 What I do here
 
